@@ -1,0 +1,25 @@
+# ninja log v6
+12	1485	7857824368199874	untitled1_autogen/timestamp	6527c5b43bfe52ed
+12	1485	7857824368199874	untitled1_autogen/mocs_compilation.cpp	6527c5b43bfe52ed
+12	1485	7857824368199874	C:/Users/k.yves/Documents/untitled1/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/untitled1_autogen/timestamp	6527c5b43bfe52ed
+12	1485	7857824368199874	C:/Users/k.yves/Documents/untitled1/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/untitled1_autogen/mocs_compilation.cpp	6527c5b43bfe52ed
+1504	8244	7857824369777843	CMakeFiles/untitled1.dir/main.cpp.obj	eda8d74f7162811b
+1498	8310	7857824369694869	CMakeFiles/untitled1.dir/untitled1_autogen/mocs_compilation.cpp.obj	71619e9f9f2128d8
+58	346	7857824987859869	untitled1_autogen/timestamp	6527c5b43bfe52ed
+58	346	7857824987859869	untitled1_autogen/mocs_compilation.cpp	6527c5b43bfe52ed
+58	346	7857824987859869	C:/Users/k.yves/Documents/untitled1/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/untitled1_autogen/timestamp	6527c5b43bfe52ed
+58	346	7857824987859869	C:/Users/k.yves/Documents/untitled1/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/untitled1_autogen/mocs_compilation.cpp	6527c5b43bfe52ed
+349	5983	7857824990777130	CMakeFiles/untitled1.dir/mainwindow.cpp.obj	6a6bc8c72c08ee64
+5984	6523	7857825047122539	untitled1.exe	433512681f2b8653
+24	294	7862214811750153	untitled1_autogen/timestamp	6527c5b43bfe52ed
+24	294	7862214811750153	untitled1_autogen/mocs_compilation.cpp	6527c5b43bfe52ed
+24	294	7862214811750153	C:/Users/k.yves/Documents/untitled1/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/untitled1_autogen/timestamp	6527c5b43bfe52ed
+24	294	7862214811750153	C:/Users/k.yves/Documents/untitled1/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/untitled1_autogen/mocs_compilation.cpp	6527c5b43bfe52ed
+295	5991	7862214814463098	CMakeFiles/untitled1.dir/mainwindow.cpp.obj	6a6bc8c72c08ee64
+5992	6816	7862214871436352	untitled1.exe	433512681f2b8653
+58	265	7862222209044590	untitled1_autogen/timestamp	6527c5b43bfe52ed
+58	265	7862222209044590	untitled1_autogen/mocs_compilation.cpp	6527c5b43bfe52ed
+58	265	7862222209044590	C:/Users/k.yves/Documents/untitled1/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/untitled1_autogen/timestamp	6527c5b43bfe52ed
+58	265	7862222209044590	C:/Users/k.yves/Documents/untitled1/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/untitled1_autogen/mocs_compilation.cpp	6527c5b43bfe52ed
+266	5600	7862222211122600	CMakeFiles/untitled1.dir/mainwindow.cpp.obj	6a6bc8c72c08ee64
+5600	6017	7862222264468604	untitled1.exe	433512681f2b8653
